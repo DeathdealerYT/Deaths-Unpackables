@@ -34,7 +34,7 @@ The aim is to recover resources wherever possible, rather than punish players fo
 
 ### Stonecutter Expanded Recipes
 
-Additional crafting recipes for certain blocks are now available in the stonecutter. It will be more resource efficient to use these recipes, which maintains parity with other pre-exisitng recipes. 
+Additional crafting recipes for certain blocks are now available in the stonecutter. It will be more resource efficient to use these recipes, which maintains parity with other pre-existing recipes. 
 
 >**Place the item into the stonecutter, then select the variant you want to create.**
 
@@ -44,11 +44,19 @@ When new blocks are added to Minecraft, they will only qualify for this datapack
 
 | Rule | Description |
 | --- | --- |
-| Material Composition | Blocks crafted entirely from a single material should generally be eligible for unpacking |
+| Material Composition | Blocks crafted entirely from a single material should generally be eligible for unpacking. |
 | Inventory Compression | Where possible, materials should be able to be compressed and decompressed for more efficient storage. |
 | Crafting Recovery | Players should be able to recover materials from accidentally crafted blocks where practical. |
-| Material Conservation | Reverse crafting must not return more material than the most efficient vanilla method of crafting that item requires |
+| Material Conservation | Reverse crafting must not return more material than the most efficient available method of crafting that item requires, including recipes introduced by the datapack. |
 | Duplication Prevention | Recipes must be evaluated alongside existing vanilla and datapack recipes to ensure they do not introduce unintended resource duplication. 
+
+## Vanilla Recipe Changes
+
+In recent Minecraft updates, Mojang has started introducing crafting changes similar to those that have been part of this datapack for several years. 
+
+When functionality provided by **Death's Unpackables** is introduced into vanilla Minecraft, the affected recipes will be reviewed on a case-by-case basis. Recipes that are made redundant or conflict with newly introduced vanilla functionality may be modified ore removed accordingly. 
+
+The intention of this datapack is to complement vanilla Minecraft, not compete with it. Where vanilla Minecraft provides equivalent functionality, there is little reason for the datapack to maintain its own implementation. 
 
 ## Compatibility
 
@@ -59,6 +67,8 @@ When new blocks are added to Minecraft, they will only qualify for this datapack
 >- 26.1
 >- 26.2 
 >- 26.3
+
+Each release will be tested prior to being released to the public. The goal here is to make the datapack load without errors. 
 
 Snapshot versions will not be supported but new blocks introduced in them will be implemented within the development branch. 
 
@@ -84,8 +94,6 @@ If you encounter an incorrect crafting ratio, a potential duplication exploit or
 - Steps to reproduce the issue.
 
 ## License
-
-<!-- Assumes the MIT License is selected for the public repository. Update this section if a different license is chosen. -->
 
 Death's Unpackables is open-source and licensed under the [MIT License](LICENSE).
 
